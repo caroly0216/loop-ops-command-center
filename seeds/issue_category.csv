@@ -1,0 +1,90 @@
+category_code,product_area,issue_category,description,default_ticket_type,default_impact,is_money_movement,has_loop_deadline
+ONB_APPLICATION,Onboarding,Application submission,Starting or completing a Loop application.,question,Low,false,false
+ONB_REVIEW_DOCS,Onboarding,Application review and document requests,"What documents are needed, or status of an application before the account is opened.",question,Low,false,false
+ONB_KYB,Onboarding,Business and identity verification,Verification stuck or documents rejected during account opening. Not for requests on an open account (SEC_INFO_REQUEST).,incident,Medium,false,false
+ONB_GUARANTEE,Onboarding,Personal guarantee,The personal guarantee required for credit.,question,Low,false,false
+ONB_DECLINED,Onboarding,Application declined,"Unhappy with, asking why, or appealing a declined application.",complaint,Medium,false,false
+ONB_LINK_BANK,Onboarding,Linking an external bank account,Connecting an external bank account (Flinks) fails.,incident,Medium,false,false
+ONB_FIRST_DEPOSIT,Onboarding,First deposit,How to fund the account for the first time.,question,Low,false,false
+SET_USER_PERMISSIONS,Account Settings,Admins and user permissions,"Adding, removing or changing roles of known users. Not for unknown users (SEC_UNKNOWN_ADMIN) or former employees (SEC_EX_EMPLOYEE).",question,Low,false,false
+SET_ACCOUNTANT_ACCESS,Account Settings,Accountant and bookkeeper access,"Giving an accountant or bookkeeper limited access, e.g. view-only.",question,Low,false,false
+SET_MULTI_ENTITY,Account Settings,Multiple entities,Managing several business entities.,question,Low,false,false
+SET_PLAN_BILLING,Account Settings,Plan and subscription fees,"Upgrading, downgrading or subscription charges.",question,Low,false,false
+SET_STATEMENTS,Account Settings,Account statements,Finding or downloading statements. Not for figures that do not match (ACC_BALANCE_RECON).,question,Low,false,false
+SET_NOTIFICATIONS,Account Settings,Notification settings,"Changing email, SMS or app alerts.",question,Low,false,false
+SET_CLOSE_ACCOUNT,Account Settings,Account closure by customer,Customer wants to close the account or withdraw remaining funds.,service_request,Low,false,false
+ACC_DETAILS,Accounts,Account details,"Where to find account number, routing number or IBAN.",question,Low,false,false
+ACC_BALANCE_RECON,Accounts,Balance or statement discrepancy,"Balances, statements or transactions that do not reconcile.",incident,High,true,false
+ACC_DEPOSIT_INSURANCE,Accounts,Deposit insurance and fund safety,"CDIC/FDIC coverage, whether funds are safe.",question,Low,false,false
+ACC_OVERDUE_DEBIT,Accounts,Debit from linked bank for overdue balance,Loop debiting the linked account for an overdue balance.,question,Low,false,false
+RCV_DETAILS,Receive Payments,Sharing receiving details,How clients should pay into Loop.,question,Low,false,false
+RCV_DELAYED,Receive Payments,Incoming payment delayed or missing,Money sent TO the customer has not arrived. Not for the customer's own outgoing payments (SND_DELAYED).,incident,High,true,false
+RCV_WRONG_AMOUNT,Receive Payments,Incoming amount incorrect,Funds arrived with a different amount.,incident,High,true,false
+RCV_REVERSED,Receive Payments,Incoming payment reversed,A received payment was pulled back or charged back.,incident,High,true,false
+RCV_NSF_FEE,Receive Payments,Returned payment (NSF) fee,Disputing or asking about an NSF fee.,complaint,Medium,false,false
+RCV_INVOICING,Receive Payments,Invoicing,Creating or sending invoices.,question,Low,false,false
+SND_BENEFICIARY,Send Payments,Payees and beneficiaries,"Adding, saving or editing payees.",question,Low,false,false
+SND_APPROVAL,Send Payments,Payment approvals,Approval workflows for outgoing payments.,question,Low,false,false
+SND_SEND_TIMING,Send Payments,"Sending, scheduling and processing time","How to send or schedule, and normal processing time. Not for a payment already late (SND_DELAYED).",question,Low,false,false
+SND_TRACKING_PROOF,Send Payments,Payment tracking and proof,"Confirmation, proof of payment or tracking.",question,Low,false,false
+SND_STATUS_MISMATCH,Send Payments,Payment status mismatch,Status in Loop conflicts with what the recipient sees.,incident,High,true,false
+SND_DELAYED,Send Payments,Outgoing payment delayed,A sent payment has not reached the recipient in the expected time.,incident,High,true,false
+SND_RETURNED,Send Payments,Outgoing payment returned,A sent payment came back or bounced. Not for incoming reversals (RCV_REVERSED).,incident,High,true,false
+SND_CANCEL,Send Payments,Cancel or correct a payment,"Cancel or change a payment, e.g. wrong account number. EFT cut-off is 5 PM ET on business days.",service_request,High,true,true
+SND_ETRANSFER_EXPIRED,Send Payments,Interac e-Transfer expired,An e-Transfer was not claimed within 30 days.,incident,High,true,true
+SND_P2P_REVERSED,Send Payments,P2P transfer reversed,A peer-to-peer transfer was reversed.,incident,High,true,false
+SND_UNSUPPORTED,Send Payments,Unsupported country or currency,Whether Loop can send to a country or currency.,question,Low,false,false
+SND_LIMITS,Send Payments,Sending limits,Per-transaction or daily limits.,question,Low,false,false
+FX_PRICING_EXPLAIN,FX,Rate and fee explanation,"Wants to understand the rate, spread or fees, or why it differs from market. Use FX_PRICING_DISPUTE only if dissatisfied and asking Loop to review or change pricing.",question,Low,false,false
+FX_CONVERT,FX,Making a conversion,"How or when to convert, e.g. outside business hours.",question,Low,false,false
+FX_FAILED,FX,Conversion delayed or failed,A conversion did not execute or is delayed.,incident,High,true,false
+FX_NO_CANCEL,FX,Cancel an executed conversion,Wants to reverse a conversion that already executed.,service_request,Low,false,false
+FX_PRICING_DISPUTE,FX,Rate or markup dispute,"Dissatisfied with the rate and asks Loop to review or change it, or repeats an unresolved complaint.",complaint,Medium,false,false
+CRD_ISSUE,Cards,Issue a new card,"New virtual or physical card, e.g. for a new employee.",question,Low,false,false
+CRD_DELIVERY,Cards,Card delivery,A new or replacement card has not arrived. Not for requesting a replacement (CRD_REPLACE).,incident,Medium,false,false
+CRD_ACTIVATION,Cards,Card activation,How to activate a physical card.,question,Low,false,false
+CRD_LIMITS_RULES,Cards,Card limits and spending rules,Changing a card's limit or rules.,question,Low,false,false
+CRD_DECLINE,Cards,Card transaction declined,The customer's own card payments are declined or failing. Not for unrecognized transactions (SEC_FRAUD).,incident,High,true,false
+CRD_AUTH_HOLD,Cards,Authorization hold,Merchant holds reducing available credit.,question,Low,false,false
+CRD_ATM,Cards,ATM withdrawals and limits,Cash withdrawals and ATM limits.,question,Low,false,false
+CRD_FOREIGN_FEE,Cards,Non-supported currency fee,"Fee on currencies other than CAD, USD, EUR, GBP.",complaint,Medium,false,false
+CRD_REFUND_FX_LOSS,Cards,FX difference on refund,A refund was less than the original charge because of FX.,complaint,Medium,false,false
+CRD_REFUND_MISSING,Cards,Merchant refund not received,"Merchant says it refunded, but the credit has not appeared.",incident,High,true,false
+CRD_DISPUTE,Cards,Card dispute or chargeback,"Disputing a charge; 60 days to notify, 90 days to submit the form.",incident,High,true,true
+CRD_LOST_STOLEN,Cards,Lost or stolen card,Reporting a lost or stolen card; charges before reporting are the customer's responsibility.,security,High,false,true
+CRD_REPLACE,Cards,Replacement card request,Requesting a replacement for a damaged or expired card.,service_request,Low,false,false
+CRD_CANCEL,Cards,Cancel a card,Closing a card.,question,Low,false,false
+CRD_PLAN_CAP,Cards,Card count limit on plan,Reaching the plan's maximum number of cards.,question,Low,false,false
+CRD_MISUSE,Cards,Employee card misuse,An employee used a company card without authorization.,security,High,false,false
+CAP_CREDIT_LIMIT,Credit & Capital,Credit limit request,Applying for or changing the card credit limit.,service_request,Low,false,false
+CAP_STATEMENT,Credit & Capital,Card statement,Card statement and due dates.,question,Low,false,false
+CAP_REPAYMENT_FX,Credit & Capital,Repayment in multiple currencies,How to repay balances in each currency.,question,Low,false,false
+CAP_LATE_INTEREST,Credit & Capital,Late payment and interest,Late fees or interest charges.,complaint,Medium,false,false
+CAP_APPLICATION,Credit & Capital,Capital application,Applying for Loop Capital.,question,Low,false,false
+CAP_DISBURSEMENT,Credit & Capital,Capital disbursement,Approved financing has not been disbursed.,incident,High,true,false
+CAP_PAYOFF,Credit & Capital,Repayment and early payoff,Repaying or paying off early.,question,Low,false,false
+EXP_RULES,Expense Management,Spending rules and auto-freeze,"Expense policies, cards frozen after exceeding a rule.",question,Low,false,false
+EXP_APPROVALS,Expense Management,Approval workflows,Setting up or using expense approvals.,question,Low,false,false
+EXP_RECEIPTS,Expense Management,Receipts and matching,Uploading receipts or matching them to transactions.,question,Low,false,false
+EXP_EXPORT,Expense Management,Exports and reports,Downloading transactions or reports.,question,Low,false,false
+INT_CONNECT,Integrations,Connecting accounting software,"How to connect QuickBooks, Xero or similar.",question,Low,false,false
+INT_SYNC_FAIL,Integrations,Sync failure,Transactions stopped syncing.,incident,Medium,false,false
+INT_DUP_MISSING,Integrations,Duplicate or missing transactions,Synced data has duplicates or gaps.,incident,Medium,false,false
+INT_MAPPING,Integrations,Account mapping,Mapping transactions to accounting categories.,question,Low,false,false
+INT_RECONNECT,Integrations,Disconnect or reconnect,Disconnecting or reconnecting an integration.,question,Low,false,false
+PRK_EARN,Perks & Referrals,Earning points,How points are earned.,question,Low,false,false
+PRK_REDEEM,Perks & Referrals,Redeeming points and travel,Redeeming points or booking travel.,question,Low,false,false
+PRK_REFERRAL,Perks & Referrals,Referral rewards,Referral programme rewards.,question,Low,false,false
+SEC_UNKNOWN_ADMIN,Security & Compliance,Unrecognized user or login,"A user, admin or login the customer does not recognize, even if the subject looks routine.",security,High,false,false
+SEC_FRAUD,Security & Compliance,Suspicious or unauthorized transaction,Transactions the customer did not make or does not recognize.,security,High,true,false
+SEC_EX_EMPLOYEE,Security & Compliance,Former employee still has access,Someone who left the company can still access the account or cards.,security,High,false,false
+SEC_PHISHING,Security & Compliance,Phishing or impersonation,Suspicious messages claiming to be from Loop.,security,High,false,false
+SEC_INFO_REQUEST,Security & Compliance,Compliance information request,Loop asked an existing customer for more information or documents.,security,High,false,false
+SEC_FUNDS_REVIEW,Security & Compliance,Funds or transaction under review,Funds held or a transaction delayed for verification or compliance review.,security,High,true,false
+SEC_ACCOUNT_RESTRICTION,Security & Compliance,"Account restricted, suspended or closed by Loop","The account or services are restricted, suspended or closed by Loop.",security,High,true,false
+SEC_SANCTIONS,Security & Compliance,Sanctions or prohibited business,Sanctioned countries or prohibited activities.,security,High,false,false
+PLT_LOGIN,Platform,Login and two-factor authentication,Cannot log in or receive 2FA codes.,incident,Medium,false,false
+PLT_WEB,Platform,Web dashboard error,Errors or pages not loading in the web dashboard.,incident,Medium,false,false
+PLT_MOBILE,Platform,Mobile app issue,Problems in the mobile app.,incident,Medium,false,false
+PLT_OUTAGE,Platform,Widespread service outage,Many customers or core functions affected at once.,incident,High,true,false
+OTHER,Other,Other,Does not fit any category above.,,,false,false

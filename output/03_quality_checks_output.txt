@@ -1,0 +1,13 @@
+03_quality_checks.sql - result
+Run date: 2026-12-11, database loop_challenge (local PostgreSQL 16.11)
+
+check_name                                                          | issues
+--------------------------------------------------------------------+-------
+customer_name: same customer, different spelling                    | 0
+customer_segment: more than one value per customer                  | 0
+monthly_revenue_usd: more than one value per customer               | 0
+country: more than one value per customer                           | 0
+resolution_time_hours / csat_score: has value but open or pending   | 0
+resolution_time_hours: missing but resolved                         | 0
+
+Result: all consistency checks passed.

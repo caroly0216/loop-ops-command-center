@@ -1,0 +1,17 @@
+05_mart.sql - result
+Run date: 2026-12-11
+Database: loop_challenge (local PostgreSQL 16.11)
+
+Reconciliation checks
+dim_date_rows | dim_customer_rows | staging_rows | fact_ticket_rows
+--------------+-------------------+--------------+-----------------
+         4017 |                27 |          100 |              100
+
+Date range check
+min_ticket_date | max_ticket_date | dim_date_start | dim_date_end | all_dates_in_range
+----------------+-----------------+----------------+--------------+-------------------
+2026-07-02      | 2026-08-13      | 2021-01-01     | 2031-12-31   | true
+
+Result: star schema built. All 100 tickets loaded into fact_ticket with
+no rows lost or duplicated; 27 customers in dim_customer; all ticket
+dates fall inside dim_date.

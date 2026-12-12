@@ -1,0 +1,2 @@
+parameter,value,description
+max_gap_hours,24,Maximum hours between consecutive tickets in the same category for them to belong to the same incident.

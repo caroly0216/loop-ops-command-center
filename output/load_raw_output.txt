@@ -1,0 +1,12 @@
+load_raw log - 2026-12-11 20:39:22
+
+Read 100 rows from bizops_challenge_support_tickets.csv
+Emptied raw.tickets
+Loaded rows into raw.tickets
+Row count: 100 (expected 100)
+Rows by status:
+  open: 7
+  pending: 5
+  resolved: 88
+
+Result: OK

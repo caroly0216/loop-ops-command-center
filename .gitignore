@@ -1,0 +1,24 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+
+# Private working documents (Chinese notes, not for GitHub)
+docs/
+
+# Office temporary files
+~$*
+
+# dbt (for later)
+target/
+dbt_packages/
+logs/
+
+# OS files
+Thumbs.db
+.DS_Store
+# Scratch queries
+sql/test.sql

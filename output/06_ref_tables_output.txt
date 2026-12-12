@@ -1,0 +1,40 @@
+06_ref_tables.sql - output
+Transcribed from the VS Code PostgreSQL Messages and Results panes.
+Run on: 2026-12-12, database loop_challenge
+
+Messages
+--------
+BEGIN
+CREATE SCHEMA
+WARNING: table "ticket_label" does not exist, skipping
+DROP TABLE
+WARNING: table "incident_rule" does not exist, skipping
+DROP TABLE
+WARNING: table "severity_level" does not exist, skipping
+DROP TABLE
+WARNING: table "priority_matrix" does not exist, skipping
+DROP TABLE
+WARNING: table "issue_category" does not exist, skipping
+DROP TABLE
+CREATE TABLE   (ref.issue_category)
+CREATE TABLE   (ref.priority_matrix)
+CREATE TABLE   (ref.severity_level)
+CREATE TABLE   (ref.incident_rule)
+CREATE TABLE   (ref.ticket_label)
+COMMIT
+Total execution time: 00:00:00.109
+
+Note: the WARNINGs are expected on the first run because the tables
+did not exist yet.
+
+Verification: tables created and empty before loading
+------------------------------------------------------
+table_name       | row_count
+-----------------+----------
+issue_category   | 0
+priority_matrix  | 0
+severity_level   | 0
+incident_rule    | 0
+ticket_label     | 0
+
+Result: OK - 5 empty tables created. Data is loaded by src/load_ref.py.

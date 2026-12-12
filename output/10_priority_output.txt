@@ -1,0 +1,60 @@
+10_priority.sql - output
+Transcribed from the VS Code PostgreSQL Messages and Results panes.
+Run on: 2026-12-12, database loop_challenge
+Source: mart.ticket_ai (claude-sonnet-5-5, prompt v1); as_of = 2026-08-14 00:00
+
+Messages
+--------
+CREATE VIEW   (mart.v_ticket_priority)
+Total execution time: 00:00:00.043
+
+Check 1: tickets by priority (total 100)
+----------------------------------------
+priority | tickets | open
+P1       | 16      | 8
+P2       | 17      | 2
+P3       | 2       | 0
+P4       | 65      | 2
+
+Check 2: escalation queue (12 open tickets)
+-------------------------------------------
+Ordering: priority, then security first, then the longest wait.
+rank | ticket   | pri | type      | waiting_h | customer                | incident
+1    | TKT-2079 | P1  | security  | 85.0      | KiteWorks Studio        | -
+2    | TKT-2081 | P1  | security  | 67.0      | Maple Ridge Imports     | -
+3    | TKT-2063 | P1  | incident  | 202.6     | NovaFleet               | CRD_DECLINE-20260804-0830
+4    | TKT-2065 | P1  | incident  | 189.2     | Cobalt Robotics         | CRD_DECLINE-20260804-0830
+5    | TKT-2071 | P1  | incident  | 134.8     | NovaFleet               | RCV_DELAYED-20260808-0915
+6    | TKT-2085 | P1  | incident  | 104.9     | Cobalt Robotics         | RCV_DELAYED-20260808-0915
+7    | TKT-2074 | P1  | incident  | 101.8     | Fieldstone Energy       | RCV_DELAYED-20260808-0915
+8    | TKT-2077 | P1  | incident  | 68.8      | Copperline Construction | RCV_DELAYED-20260808-0915
+9    | TKT-2068 | P2  | incident  | 167.6     | Arcadia Foods           | CRD_DECLINE-20260804-0830
+10   | TKT-2072 | P2  | incident  | 123.8     | Cobalt Robotics         | RCV_DELAYED-20260808-0915
+11   | TKT-2057 | P4  | question  | 203.0     | Foundry AI              | -
+12   | TKT-2058 | P4  | complaint | 154.0     | TrueNorth Travel        | -
+
+Check 3: all P1 tickets (16), reviewed by hand
+----------------------------------------------
+SND_CANCEL (2):   TKT-2046, 2047  - payment sent to a wrong account
+CRD_DECLINE (5):  TKT-2062, 2063, 2065, 2083, 2084
+RCV_DELAYED (5):  TKT-2071, 2073, 2074, 2077, 2085
+Security (4):     TKT-2079 unknown admin, 2080 former employee,
+                  2081 account restricted, 2082 unrecognised transaction
+All 16 judged reasonable. Compared with the earlier keyword rules (13 P1),
+the AI added TKT-2063, 2083, 2084 (NovaFleet: all 7 cards declined, repeated
+follow-ups), which keywords could not detect.
+
+Check 4: urgency raised by a Loop deadline
+------------------------------------------
+0 rows - the two SND_CANCEL tickets were already High/High from the AI.
+
+Findings
+--------
+- 6 of the 8 open P1 tickets belong to the two SEV2 incidents: fixing two
+  platform problems clears most of the urgent queue.
+- Cobalt's wire: first ticket TKT-2072 is P2; the follow-up TKT-2085 adds the
+  payroll deadline and becomes P1.
+- Ordering: within the same priority, security tickets come first, then the
+  longest wait (TKT-2079 and TKT-2081 move to rank 1 and 2).
+
+Result: OK

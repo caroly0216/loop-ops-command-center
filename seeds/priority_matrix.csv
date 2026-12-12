@@ -1,0 +1,10 @@
+impact,urgency,priority
+High,High,P1
+High,Medium,P2
+High,Low,P3
+Medium,High,P2
+Medium,Medium,P3
+Medium,Low,P4
+Low,High,P3
+Low,Medium,P4
+Low,Low,P4

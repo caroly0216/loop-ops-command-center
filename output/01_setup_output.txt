@@ -1,0 +1,35 @@
+01_setup.sql - execution log
+Run date: 2026-12-11
+Server: local PostgreSQL 16.11 (localhost:15432), user postgres
+
+--------------------------------------------------
+Step 1: Create database (connected to: postgres)
+--------------------------------------------------
+5:32:05 PM  Started executing query at Line 6
+CREATE DATABASE
+Total execution time: 00:00:00.701
+
+--------------------------------------------------
+Step 2: Create schemas (connected to: loop_challenge)
+--------------------------------------------------
+5:34:17 PM  Started executing query at Line 9
+CREATE SCHEMA
+5:34:17 PM  Started executing query at Line 9
+CREATE SCHEMA
+5:34:17 PM  Started executing query at Line 10
+CREATE SCHEMA
+Total execution time: 00:00:00.035
+
+Result: database loop_challenge created; schemas raw, staging, mart created.
+
+--------------------------------------------------
+Step 3: Verify schemas (connected to: loop_challenge)
+--------------------------------------------------
+5:45:42 PM  Started executing query at Line 14
+schema_name
+-----------
+mart
+staging
+raw
+(3 row(s) affected)
+Total execution time: 00:00:00.029

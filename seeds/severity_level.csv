@@ -1,0 +1,5 @@
+severity,requires_money_movement,min_customers,min_customer_share,description
+SEV1,true,3,0.5,"Core money function widely unavailable (at least 50% of active customers), or a security incident affecting 3 or more customers."
+SEV2,true,3,,Core money function unavailable for 3 or more customers.
+SEV3,false,3,,Non-money function failing for 3 or more customers.
+SEV4,,2,,"Early warning: 2 customers report the same issue within 24 hours. Upgrades automatically when a third customer reports."

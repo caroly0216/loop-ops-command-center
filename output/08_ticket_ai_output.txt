@@ -1,0 +1,13 @@
+08_ticket_ai.sql - output
+Transcribed from the VS Code PostgreSQL Messages and Results panes.
+Run on: 2026-12-12, database loop_challenge
+
+Messages
+--------
+CREATE TABLE   (mart.ticket_ai)
+Total execution time: 00:00:00.042
+
+Check 1: rows by status        -> 0 rows (expected before ai_classify.py runs)
+Check 2: codes not in taxonomy -> 0 rows (expected)
+
+Result: OK - empty AI result table created.

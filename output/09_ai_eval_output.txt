@@ -1,0 +1,50 @@
+09_ai_eval.sql - output
+Transcribed from the VS Code PostgreSQL Messages and Results panes.
+Run on: 2026-12-12, database loop_challenge
+AI: claude-sonnet-5-5 (effort low), prompt version v1
+
+Messages
+--------
+CREATE VIEW   (mart.v_ai_vs_label)
+
+Check 1: headline metrics
+-------------------------
+labelled tickets       100
+AI classified          100
+category correct        98   -> category accuracy 98.0%
+type correct            99   -> type accuracy 99.0%
+security labelled        4
+security found by AI     4   -> security recall 4/4
+
+Check 2: type agreement by label type
+-------------------------------------
+label_type       | tickets | ai_agrees | agree_pct
+question         | 62      | 62        | 100.0
+incident         | 29      | 29        | 100.0
+security         | 4       | 4         | 100.0
+complaint        | 3       | 2         | 66.7
+service_request  | 2       | 2         | 100.0
+
+Check 3: disagreements
+----------------------
+TKT-2009  label ACC_DETAILS / question         AI RCV_DETAILS / question
+          AI reason: the customer needs details to share with a client.
+          Note: the same text appears in 6 tickets; the AI chose ACC_DETAILS
+          for the other 5. The two categories overlap.
+TKT-2086  label FX_PRICING_DISPUTE / complaint AI FX_PRICING_EXPLAIN / question
+          AI reason: the customer only wants to understand the rate difference.
+          Note: the label treats an unresolved follow-up as a complaint; this
+          rule is not written in the AI instructions.
+
+Check 4: AI impact x urgency (not labelled)
+-------------------------------------------
+impact | urgency | tickets
+High   | High    | 16
+High   | Medium  | 17
+Medium | Medium  | 2
+Medium | Low     | 2
+Low    | Medium  | 1
+Low    | Low     | 62
+
+Result: OK. Both misses come from the taxonomy and the prompt (overlapping
+categories, an unwritten labelling rule), not from reading the ticket wrongly.

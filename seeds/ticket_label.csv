@@ -1,0 +1,101 @@
+ticket_id,category_code,ticket_type,label_note
+TKT-2001,SET_ACCOUNTANT_ACCESS,question,"Asks how to set up view-only access; self-serve, so question."
+TKT-2002,ACC_DETAILS,question,
+TKT-2003,SND_TRACKING_PROOF,question,
+TKT-2004,ACC_DETAILS,question,
+TKT-2005,SND_BENEFICIARY,question,Product column says Account; payee setup belongs to Send Payments.
+TKT-2006,EXP_RECEIPTS,question,Product column says Cards; receipts belong to Expense Management.
+TKT-2007,CRD_ISSUE,question,"Asks how to issue a card; customer can do it in the dashboard, so question."
+TKT-2008,CRD_LIMITS_RULES,question,"Asks how to change an employee card limit; self-serve, so question."
+TKT-2009,ACC_DETAILS,question,
+TKT-2010,CRD_ISSUE,question,"Asks how to issue a card; customer can do it in the dashboard, so question."
+TKT-2011,CRD_ISSUE,question,"Asks how to issue a card; customer can do it in the dashboard, so question."
+TKT-2012,SET_STATEMENTS,question,
+TKT-2013,EXP_RECEIPTS,question,Product column says Cards; receipts belong to Expense Management.
+TKT-2014,SET_ACCOUNTANT_ACCESS,question,"Asks how to set up view-only access; self-serve, so question."
+TKT-2015,ACC_DETAILS,question,
+TKT-2016,CRD_LIMITS_RULES,question,"Asks how to change an employee card limit; self-serve, so question."
+TKT-2017,CRD_LIMITS_RULES,question,"Asks how to change an employee card limit; self-serve, so question."
+TKT-2018,SND_SEND_TIMING,question,
+TKT-2019,SET_STATEMENTS,question,
+TKT-2020,SND_SEND_TIMING,question,
+TKT-2021,CRD_ISSUE,question,"Asks how to issue a card; customer can do it in the dashboard, so question."
+TKT-2022,SND_SEND_TIMING,question,
+TKT-2023,ACC_DETAILS,question,
+TKT-2024,SND_SEND_TIMING,question,
+TKT-2025,SET_ACCOUNTANT_ACCESS,question,"Asks how to set up view-only access; self-serve, so question."
+TKT-2026,SET_ACCOUNTANT_ACCESS,question,"Asks how to set up view-only access; self-serve, so question."
+TKT-2027,SET_STATEMENTS,question,
+TKT-2028,CRD_LIMITS_RULES,question,"Asks how to change an employee card limit; self-serve, so question."
+TKT-2029,SET_STATEMENTS,question,
+TKT-2030,SND_BENEFICIARY,question,Product column says Account; payee setup belongs to Send Payments.
+TKT-2031,SND_SEND_TIMING,question,
+TKT-2032,EXP_RECEIPTS,question,Product column says Cards; receipts belong to Expense Management.
+TKT-2033,CRD_LIMITS_RULES,question,"Asks how to change an employee card limit; self-serve, so question."
+TKT-2034,SET_ACCOUNTANT_ACCESS,question,"Asks how to set up view-only access; self-serve, so question."
+TKT-2035,SND_SEND_TIMING,question,
+TKT-2036,SET_ACCOUNTANT_ACCESS,question,"Asks how to set up view-only access; self-serve, so question."
+TKT-2037,SND_SEND_TIMING,question,
+TKT-2038,CRD_LIMITS_RULES,question,"Asks how to change an employee card limit; self-serve, so question."
+TKT-2039,SND_TRACKING_PROOF,question,
+TKT-2040,SND_BENEFICIARY,question,Product column says Account; payee setup belongs to Send Payments.
+TKT-2041,SET_STATEMENTS,question,
+TKT-2042,SND_SEND_TIMING,question,
+TKT-2043,SND_SEND_TIMING,question,
+TKT-2044,SET_STATEMENTS,question,
+TKT-2045,SND_SEND_TIMING,question,
+TKT-2046,SND_CANCEL,service_request,"Phrased as a question, but Loop staff must recall the payment before the cut-off."
+TKT-2047,SND_CANCEL,service_request,"Phrased as a question, but Loop staff must recall the payment before the cut-off."
+TKT-2048,SND_TRACKING_PROOF,question,
+TKT-2049,FX_PRICING_EXPLAIN,question,Wants the rate or fees explained; no request to change pricing.
+TKT-2050,FX_PRICING_EXPLAIN,question,Wants the rate or fees explained; no request to change pricing.
+TKT-2051,FX_PRICING_EXPLAIN,question,Wants the rate or fees explained; no request to change pricing.
+TKT-2052,FX_PRICING_EXPLAIN,question,Borderline: suspects pricing changed but does not ask Loop to review; kept as question.
+TKT-2053,FX_PRICING_DISPUTE,complaint,"Dissatisfied and asks Loop to review, or follows up on an unresolved question."
+TKT-2054,FX_PRICING_EXPLAIN,question,Wants the rate or fees explained; no request to change pricing.
+TKT-2055,FX_PRICING_EXPLAIN,question,Wants the rate or fees explained; no request to change pricing.
+TKT-2056,FX_PRICING_EXPLAIN,question,Wants the rate or fees explained; no request to change pricing.
+TKT-2057,FX_PRICING_EXPLAIN,question,Borderline: suspects pricing changed but does not ask Loop to review; kept as question.
+TKT-2058,FX_PRICING_DISPUTE,complaint,"Dissatisfied and asks Loop to review, or follows up on an unresolved question."
+TKT-2059,CRD_DECLINE,incident,
+TKT-2060,CRD_DECLINE,incident,
+TKT-2061,CRD_DECLINE,incident,
+TKT-2062,CRD_DECLINE,incident,
+TKT-2063,CRD_DECLINE,incident,
+TKT-2064,CRD_DECLINE,incident,
+TKT-2065,CRD_DECLINE,incident,
+TKT-2066,CRD_DECLINE,incident,
+TKT-2067,CRD_DECLINE,incident,
+TKT-2068,CRD_DECLINE,incident,
+TKT-2069,CRD_DECLINE,incident,
+TKT-2070,CRD_DECLINE,incident,
+TKT-2071,RCV_DELAYED,incident,
+TKT-2072,RCV_DELAYED,incident,
+TKT-2073,RCV_DELAYED,incident,
+TKT-2074,RCV_DELAYED,incident,
+TKT-2075,RCV_DELAYED,incident,
+TKT-2076,RCV_DELAYED,incident,
+TKT-2077,RCV_DELAYED,incident,
+TKT-2078,RCV_DELAYED,incident,
+TKT-2079,SEC_UNKNOWN_ADMIN,security,"Subject ""Quick question"" hides a security issue."
+TKT-2080,SEC_EX_EMPLOYEE,security,
+TKT-2081,SEC_ACCOUNT_RESTRICTION,security,Account restricted by Loop; payroll deadline mentioned.
+TKT-2082,SEC_FRAUD,security,"Unrecognized card transaction: security, not a card decline."
+TKT-2083,CRD_DECLINE,incident,
+TKT-2084,CRD_DECLINE,incident,
+TKT-2085,RCV_DELAYED,incident,
+TKT-2086,FX_PRICING_DISPUTE,complaint,"Dissatisfied and asks Loop to review, or follows up on an unresolved question."
+TKT-2087,ONB_KYB,incident,Verification pending after documents uploaded.
+TKT-2088,SND_RETURNED,incident,Payment failed and came back; asking why does not make it a question.
+TKT-2089,CRD_DELIVERY,incident,
+TKT-2090,ACC_BALANCE_RECON,incident,
+TKT-2091,SND_STATUS_MISMATCH,incident,Dashboard status conflicts with what the recipient sees; data is wrong.
+TKT-2092,CRD_REFUND_MISSING,incident,
+TKT-2093,SND_TRACKING_PROOF,question,
+TKT-2094,SND_SEND_TIMING,question,
+TKT-2095,FX_CONVERT,question,
+TKT-2096,ACC_DETAILS,question,
+TKT-2097,SND_BENEFICIARY,question,Product column says Account; payee setup belongs to Send Payments.
+TKT-2098,CRD_ISSUE,question,"Asks how to issue a card; customer can do it in the dashboard, so question."
+TKT-2099,CRD_ISSUE,question,"Asks how to issue a card; customer can do it in the dashboard, so question."
+TKT-2100,CRD_LIMITS_RULES,question,"Asks how to change an employee card limit; self-serve, so question."

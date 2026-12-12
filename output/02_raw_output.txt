@@ -1,0 +1,16 @@
+02_raw.sql - execution log
+Run date: 2026-12-11
+Server: local PostgreSQL 16.11 (localhost:5432), database loop_challenge
+Execution log transcribed from the VS Code PostgreSQL extension output.
+
+--------------------------------------------------
+Create raw.tickets
+--------------------------------------------------
+6:32:14 PM  Started executing query at Line 1
+NOTICE: table "tickets" does not exist, skipping
+DROP TABLE
+6:32:14 PM  Started executing query at Line 10
+CREATE TABLE
+Total execution time: 00:00:00.016
+
+Result: raw.tickets created (12 TEXT columns, empty). Data is loaded by src/load_raw.py.

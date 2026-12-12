@@ -1,0 +1,11 @@
+04_staging.sql - result
+Run date: 2026-12-11
+Database: loop_challenge (local PostgreSQL 16.11)
+
+raw_rows | staging_rows | rejected_rows
+---------+--------------+--------------
+     100 |          100 |             0
+
+Result: all 100 rows passed every rule and were loaded into
+staging.tickets with proper data types. No rows were rejected
+(staging.tickets_rejected is empty).
